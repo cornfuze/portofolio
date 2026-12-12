@@ -126,6 +126,36 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Shofi's Pond",
+      slug: "shofis-pond",
+      href: "https://pond.sakara.my.id/",
+      dates: "Oct 2026 - Dec 2026",
+      active: true,
+      featured: true,
+      year: 2026,
+      category: "Creative Web",
+      description:
+        "A single-screen interactive ASCII koi pond powered by 20-node spine inverse kinematics and sub-pixel character rasterization. Features real-time feeding, rain, and daylight cycles, persistent school state across visits, and shareable postcard snapshots.",
+      technologies: [
+        "Laravel 13",
+        "Inertia.js",
+        "Vue 3",
+        "TypeScript",
+        "Tailwind CSS",
+        "HTML5 Canvas",
+        "GitHub Actions",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://pond.sakara.my.id/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/shofipond.webp",
+      video: "",
+    },
+    {
       title: "Ir. Soekarno Type-A Terminal",
       slug: "irsoekarno-type-a-terminal",
       href: "https://ttairsoekarno.id/",
